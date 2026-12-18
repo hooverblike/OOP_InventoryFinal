@@ -1,0 +1,11 @@
+D:\School Stuff\OOP\Labs\SemesterProject\bin\Debug\SemesterProject.exe.config
+D:\School Stuff\OOP\Labs\SemesterProject\bin\Debug\SemesterProject.exe
+D:\School Stuff\OOP\Labs\SemesterProject\bin\Debug\SemesterProject.pdb
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.csproj.AssemblyReference.cache
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.FormLogin.resources
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.InventoryDashboard.resources
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.Properties.Resources.resources
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.csproj.GenerateResource.cache
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.csproj.CoreCompileInputs.cache
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.exe
+D:\School Stuff\OOP\Labs\SemesterProject\obj\Debug\SemesterProject.pdb
